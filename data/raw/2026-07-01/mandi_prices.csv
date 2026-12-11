@@ -1,0 +1,975 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+03/07/2026,Rice,3,Palghar,Local,APMC VASAI,4750,3390,3950,Maharashtra,1009 Kar
+02/07/2026,Rice,3,Palghar,Local,APMC VASAI,4850,3150,3350,Maharashtra,1009 Kar
+21/07/2026,Rice,3,Palghar,Local,APMC VASAI,4250,3390,3890,Maharashtra,1009 Kar
+28/07/2026,Rice,3,Palghar,Local,APMC VASAI,4960,3390,4150,Maharashtra,1009 Kar
+01/07/2026,Rice,3,Palghar,Local,APMC VASAI,3960,2795,3540,Maharashtra,1009 Kar
+10/07/2026,Rice,3,Palghar,Local,APMC VASAI,4920,3250,3790,Maharashtra,1009 Kar
+15/07/2026,Rice,3,Palghar,Local,APMC VASAI,3890,2795,3350,Maharashtra,1009 Kar
+18/07/2026,Rice,3,Palghar,Local,APMC VASAI,5350,3560,4450,Maharashtra,1009 Kar
+20/07/2026,Rice,3,Palghar,Local,APMC VASAI,4750,3250,4150,Maharashtra,1009 Kar
+31/07/2026,Rice,3,Palghar,Local,APMC VASAI,4750,3390,4260,Maharashtra,1009 Kar
+14/07/2026,Rice,3,Palghar,Local,APMC VASAI,3960,3250,3350,Maharashtra,1009 Kar
+16/07/2026,Rice,3,Palghar,Local,APMC VASAI,4960,3250,3790,Maharashtra,1009 Kar
+17/07/2026,Rice,3,Palghar,Local,APMC VASAI,4250,3250,3950,Maharashtra,1009 Kar
+22/07/2026,Rice,3,Palghar,Local,APMC VASAI,4960,3750,4450,Maharashtra,1009 Kar
+30/07/2026,Rice,3,Palghar,Local,APMC VASAI,4920,3250,3790,Maharashtra,1009 Kar
+09/07/2026,Rice,3,Palghar,Local,APMC VASAI,4760,3505,4250,Maharashtra,1009 Kar
+13/07/2026,Rice,3,Palghar,Local,APMC VASAI,4850,2980,3425,Maharashtra,1009 Kar
+24/07/2026,Rice,3,Palghar,Local,APMC VASAI,4850,3150,3540,Maharashtra,1009 Kar
+27/07/2026,Rice,3,Palghar,Local,APMC VASAI,4250,3800,4150,Maharashtra,1009 Kar
+17/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+21/07/2026,Cow,212,Palghar,Local,Kalyan APMC,55000,45000,50000,Maharashtra,Other
+16/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+20/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+29/07/2026,Rice,3,Palghar,Local,Kalyan APMC,3600,3400,3500,Maharashtra,Other
+03/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+06/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+09/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,10000,9000,9500,Maharashtra,Other
+12/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+16/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+20/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+21/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+23/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+06/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+09/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+13/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+15/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+28/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+30/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+20/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+02/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2200,2100,2150,Maharashtra,2nd Sort
+24/07/2026,Onion,23,Palghar,Local,Kalyan APMC,1000,800,900,Maharashtra,2nd Sort
+03/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,22000,16000,19000,Maharashtra,Other
+30/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,18000,12000,15000,Maharashtra,Other
+01/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,22000,16000,19000,Maharashtra,Other
+16/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+29/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+10/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,2500,3800,Maharashtra,Totapuri
+16/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Totapuri
+29/07/2026,Mango,20,Palghar,Local,Kalyan APMC,2500,1800,2150,Maharashtra,Totapuri
+28/07/2026,Mango,20,Palghar,Local,Kalyan APMC,2400,2000,2200,Maharashtra,Totapuri
+07/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2300,2000,2150,Maharashtra,1st Sort
+22/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2300,2200,2250,Maharashtra,1st Sort
+23/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2700,2500,2600,Maharashtra,1st Sort
+24/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,1st Sort
+21/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1200,1100,1150,Maharashtra,Other
+22/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1200,1100,1150,Maharashtra,Other
+02/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1200,1100,1150,Maharashtra,Other
+03/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1300,1200,1250,Maharashtra,Other
+02/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3600,3800,Maharashtra,Other
+09/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,16000,14000,15000,Maharashtra,Other
+14/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+21/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13000,14000,Maharashtra,Other
+24/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13000,14000,Maharashtra,Other
+30/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14500,12500,12500,Maharashtra,Other
+27/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+24/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3000,2200,2500,Maharashtra,Other
+22/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1500,1000,1250,Maharashtra,Other
+23/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1500,1000,1200,Maharashtra,Other
+27/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,2500,1800,2000,Maharashtra,Other
+03/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,12000,10000,11000,Maharashtra,Other
+07/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,12000,10000,11000,Maharashtra,Other
+24/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,18000,16000,17000,Maharashtra,Other
+29/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,16000,10000,13000,Maharashtra,Other
+07/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+09/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+15/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+28/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+02/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,2000,1800,1900,Maharashtra,Other
+27/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,2000,1200,1600,Maharashtra,Other
+09/07/2026,Guar,75,Palghar,Local,Kalyan APMC,3500,3200,3300,Maharashtra,Other
+22/07/2026,Guar,75,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+17/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+21/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+23/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+03/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+12/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+10/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+29/07/2026,Guar,75,Palghar,Local,Kalyan APMC,8000,7000,7500,Maharashtra,Other
+02/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,8000,7000,7500,Maharashtra,Other
+27/07/2026,Apple,17,Palghar,Local,Kalyan APMC,24000,20000,22000,Maharashtra,Simla
+28/07/2026,Apple,17,Palghar,Local,Kalyan APMC,24000,20000,22000,Maharashtra,Simla
+08/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12000,11000,11500,Maharashtra,Mogan Medium
+13/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12000,11000,11500,Maharashtra,Mogan Medium
+22/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+27/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+06/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7400,6400,6900,Maharashtra,Other
+12/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7500,6500,7000,Maharashtra,Other
+24/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7800,6600,7600,Maharashtra,Other
+02/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,1500,1200,1350,Maharashtra,Other
+03/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+12/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+24/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2500,1500,2000,Maharashtra,Other
+20/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,600,450,525,Maharashtra,Other
+09/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1800,1900,Maharashtra,Other
+21/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,3000,1800,2400,Maharashtra,Other
+15/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14000,12000,13000,Maharashtra,White
+22/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14000,12000,13000,Maharashtra,White
+03/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+15/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+16/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+20/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+27/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,4500,5200,Maharashtra,Other
+24/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,4500,5200,Maharashtra,Other
+07/07/2026,Beans,94,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+10/07/2026,Beans,94,Palghar,Local,Kalyan APMC,3500,3000,3300,Maharashtra,Other
+14/07/2026,Beans,94,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+21/07/2026,Beans,94,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+24/07/2026,Beans,94,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+03/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+07/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+12/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+10/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+15/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,6500,6000,6250,Maharashtra,Other
+16/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,6500,5000,5750,Maharashtra,Other
+14/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+21/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+28/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+29/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,6800,7800,Maharashtra,Other
+01/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,4000,3500,3900,Maharashtra,Other
+14/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,3000,2500,2800,Maharashtra,Other
+21/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4000,2800,3400,Maharashtra,Other
+22/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4000,2800,3500,Maharashtra,Other
+27/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3500,2000,2500,Maharashtra,Other
+29/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,5000,4500,4750,Maharashtra,Other
+02/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+07/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+08/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+07/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,7000,5000,6000,Maharashtra,Other
+12/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+14/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+21/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+29/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+28/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+23/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,15000,11000,12500,Maharashtra,Other
+27/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,14000,11000,12500,Maharashtra,Other
+24/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,14000,12000,12500,Maharashtra,Other
+29/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,14000,10000,12000,Maharashtra,Other
+02/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+03/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+08/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+10/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+14/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,85000,75000,80000,Maharashtra,Other
+21/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+22/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+23/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,85000,75000,80000,Maharashtra,Other
+27/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+12/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+21/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+12/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+21/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+02/07/2026,Guava,185,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+07/07/2026,Guava,185,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+22/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,2800,3400,Maharashtra,Other
+24/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,3600,3000,3300,Maharashtra,Other
+29/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+28/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+02/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,3500,2800,3150,Maharashtra,Other
+06/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+12/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+10/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+14/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+12/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+14/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+22/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2400,1300,1800,Maharashtra,Other
+23/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2500,1200,1800,Maharashtra,Other
+10/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+13/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3600,3000,3300,Maharashtra,Other
+01/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3000,2800,2900,Maharashtra,Other
+07/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+08/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+09/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+12/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+28/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+10/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3300,Maharashtra,Sharbati
+03/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+16/07/2026,Lime,180,Palghar,Local,Kalyan APMC,5000,4500,4800,Maharashtra,Other
+21/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+23/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,4000,4500,Maharashtra,Other
+24/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+29/07/2026,Lime,180,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+03/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+08/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2500,2800,Maharashtra,Other
+09/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2500,2800,Maharashtra,Other
+02/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,85000,75000,80000,Maharashtra,Other
+21/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,85000,75000,80000,Maharashtra,Other
+23/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+10/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2800,1600,2200,Maharashtra,1st Sort
+28/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2300,1800,2050,Maharashtra,1st Sort
+30/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2400,2100,2250,Maharashtra,1st Sort
+28/07/2026,Onion,23,Palghar,Local,Kalyan APMC,1700,1500,1600,Maharashtra,2nd Sort
+10/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,16000,18000,Maharashtra,Other
+16/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,22000,12000,17000,Maharashtra,Other
+21/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,15000,17500,Maharashtra,Other
+13/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,16000,18000,Maharashtra,Other
+15/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,17500,10000,15000,Maharashtra,Other
+27/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,16000,18000,Maharashtra,Other
+29/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+02/07/2026,Apple,17,Palghar,Local,Kalyan APMC,22000,12000,17000,Maharashtra,Simla
+09/07/2026,Apple,17,Palghar,Local,Kalyan APMC,20000,15000,18000,Maharashtra,Simla
+30/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,7000,5500,6250,Maharashtra,Other
+06/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+09/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+14/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+16/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+29/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+28/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+30/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+09/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7500,6500,7000,Maharashtra,Other
+10/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7300,6400,6900,Maharashtra,Other
+15/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7600,6600,7000,Maharashtra,Other
+21/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7800,6600,7600,Maharashtra,Other
+30/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7600,6600,7100,Maharashtra,Other
+01/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,2000,1600,1850,Maharashtra,Other
+12/07/2026,Guar,75,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+15/07/2026,Guar,75,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+28/07/2026,Guar,75,Palghar,Local,Kalyan APMC,8000,7000,7500,Maharashtra,Other
+12/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12000,11000,11500,Maharashtra,Mogan Medium
+14/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12000,11000,11500,Maharashtra,Mogan Medium
+17/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+08/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3000,2800,2900,Maharashtra,Other
+14/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3600,3000,3300,Maharashtra,Other
+07/07/2026,Orange,18,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+08/07/2026,Orange,18,Palghar,Local,Kalyan APMC,6000,3500,4700,Maharashtra,Other
+01/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+07/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+20/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+24/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+28/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+30/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+24/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2000,1200,1600,Maharashtra,Other
+29/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2000,1000,1500,Maharashtra,Other
+27/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2000,1200,1800,Maharashtra,Other
+28/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,18000,11000,14500,Maharashtra,Other
+14/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1200,800,1000,Maharashtra,Other
+16/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,2000,1600,1700,Maharashtra,Other
+20/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1800,1200,1500,Maharashtra,Other
+29/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,2000,1200,1600,Maharashtra,Other
+28/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+01/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+07/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+08/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,10000,9000,9500,Maharashtra,Other
+15/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+27/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+24/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+28/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,14000,10000,12000,Maharashtra,Other
+12/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+16/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+28/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+02/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+15/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+17/07/2026,Rice,3,Palghar,Local,Kalyan APMC,3500,2800,3100,Maharashtra,Other
+24/07/2026,Rice,3,Palghar,Local,Kalyan APMC,3500,2800,3100,Maharashtra,Other
+31/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+14/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,1000,800,900,Maharashtra,Other
+28/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,750,600,700,Maharashtra,Other
+30/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,800,600,700,Maharashtra,Other
+16/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1500,1700,Maharashtra,Other
+28/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2500,1800,2150,Maharashtra,Other
+02/07/2026,Cow,212,Palghar,Local,Kalyan APMC,55000,45000,50000,Maharashtra,Other
+03/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+12/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+10/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+14/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+20/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+27/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+24/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+29/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+01/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+02/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+20/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+24/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+29/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,5000,4500,4750,Maharashtra,Other
+28/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+09/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4200,3800,4000,Maharashtra,Other
+07/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3500,3000,3250,Maharashtra,Other
+08/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,4000,2000,3500,Maharashtra,Other
+09/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,4000,2000,3000,Maharashtra,Other
+12/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+20/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+12/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+16/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+20/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4500,3000,3750,Maharashtra,Other
+22/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+23/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+09/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,7000,5000,6000,Maharashtra,Other
+27/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,8000,5000,6500,Maharashtra,Other
+12/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+29/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,5500,4000,4750,Maharashtra,Other
+28/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+30/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,5000,3500,4250,Maharashtra,Other
+02/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+03/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+08/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+07/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+15/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,2800,3150,Maharashtra,Sharbati
+14/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+20/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,2800,3100,Maharashtra,Sharbati
+17/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,2800,3150,Maharashtra,Sharbati
+23/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,4000,3000,3500,Maharashtra,Sharbati
+01/07/2026,Guava,185,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+29/07/2026,Guava,185,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+27/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+07/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3500,3000,3250,Maharashtra,Other
+09/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+14/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+20/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+09/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1800,1500,1600,Maharashtra,Other
+03/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4500,3000,3800,Maharashtra,Other
+02/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+09/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4000,3200,3500,Maharashtra,Other
+24/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,6000,3500,5000,Maharashtra,Other
+10/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+30/07/2026,Lime,180,Palghar,Local,Kalyan APMC,5500,3500,4500,Maharashtra,Other
+01/07/2026,Beans,94,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+20/07/2026,Beans,94,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+22/07/2026,Beans,94,Palghar,Local,Kalyan APMC,6000,4500,5500,Maharashtra,Other
+29/07/2026,Beans,94,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+30/07/2026,Beans,94,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+02/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3500,3700,Maharashtra,Other
+08/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+09/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+20/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+27/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+24/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3200,3500,Maharashtra,Other
+29/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+01/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8900,6900,7900,Maharashtra,Other
+03/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8900,6900,7900,Maharashtra,Other
+06/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8900,6900,7900,Maharashtra,Other
+16/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8350,Maharashtra,Other
+17/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8550,Maharashtra,Other
+27/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8350,Maharashtra,Other
+30/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,6800,7800,Maharashtra,Other
+02/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,17000,10000,13500,Maharashtra,Other
+12/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,10000,8000,9000,Maharashtra,Other
+28/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,14000,11000,12500,Maharashtra,Other
+21/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,2800,3400,Maharashtra,Other
+23/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4500,3000,4000,Maharashtra,Other
+30/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+10/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1400,1200,1300,Maharashtra,Other
+16/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14000,12000,13000,Maharashtra,White
+28/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,16000,12000,14000,Maharashtra,White
+29/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,16000,12000,14000,Maharashtra,White
+10/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+03/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+06/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+13/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+29/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14500,12500,13500,Maharashtra,Other
+08/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,8000,7000,7500,Maharashtra,Other
+13/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1400,1200,1300,Maharashtra,Other
+23/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1300,1000,1200,Maharashtra,Other
+28/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1200,800,1000,Maharashtra,Other
+07/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,2200,2000,2100,Maharashtra,Other
+12/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+10/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+16/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2500,2700,Maharashtra,Other
+21/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2200,2600,Maharashtra,Other
+07/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2300,2000,2150,Maharashtra,Other
+09/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,3000,2500,2800,Maharashtra,Other
+10/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,3500,3000,3300,Maharashtra,Other
+21/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2200,1200,1700,Maharashtra,Other
+29/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+15/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1500,1700,Maharashtra,Other
+22/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1200,1600,Maharashtra,Other
+23/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2500,1500,2000,Maharashtra,Other
+27/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2500,1800,2000,Maharashtra,Other
+08/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3200,3500,Maharashtra,Other
+10/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+15/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+14/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,2800,3400,Maharashtra,Other
+20/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4500,3000,3750,Maharashtra,Other
+22/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,3500,2000,3000,Maharashtra,Other
+23/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,3500,2000,3000,Maharashtra,Other
+29/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,800,600,700,Maharashtra,Other
+21/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,700,500,600,Maharashtra,Other
+22/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,900,600,750,Maharashtra,Other
+23/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,800,600,700,Maharashtra,Other
+27/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,750,600,700,Maharashtra,Other
+24/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,800,600,700,Maharashtra,Other
+30/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,14000,10000,12000,Maharashtra,Other
+24/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+09/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+10/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+01/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,7000,4000,5700,Maharashtra,Other
+10/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+22/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,8500,5500,6500,Maharashtra,Other
+28/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,8000,5000,6500,Maharashtra,Other
+01/07/2026,Orange,18,Palghar,Local,Kalyan APMC,6000,3000,4800,Maharashtra,Other
+06/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3000,2800,2900,Maharashtra,Other
+03/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3500,2500,3250,Maharashtra,Other
+10/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3500,3000,3200,Maharashtra,Other
+15/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3000,1500,2400,Maharashtra,Other
+30/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,2200,1300,1750,Maharashtra,Other
+21/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,14000,11000,12500,Maharashtra,Other
+30/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,14000,9000,11500,Maharashtra,Other
+22/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,4000,2800,3600,Maharashtra,Sharbati
+24/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,2800,3100,Maharashtra,Sharbati
+28/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3600,3000,3300,Maharashtra,Sharbati
+14/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,2500,2000,2200,Maharashtra,Other
+20/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+24/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3500,2600,3000,Maharashtra,Other
+28/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+29/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+30/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+20/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2500,1500,2000,Maharashtra,Other
+01/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+03/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+07/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+27/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+03/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+16/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,7000,6500,6800,Maharashtra,Other
+14/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+23/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+15/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1300,1100,1200,Maharashtra,Other
+14/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1400,1200,1300,Maharashtra,Other
+16/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1300,1100,1200,Maharashtra,Other
+20/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1300,1200,1250,Maharashtra,Other
+24/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+21/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,4500,5250,Maharashtra,Other
+23/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+02/07/2026,Beans,94,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+03/07/2026,Beans,94,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+08/07/2026,Beans,94,Palghar,Local,Kalyan APMC,3500,3000,3300,Maharashtra,Other
+09/07/2026,Beans,94,Palghar,Local,Kalyan APMC,3500,3000,3300,Maharashtra,Other
+23/07/2026,Beans,94,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+01/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+02/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8900,6900,8000,Maharashtra,Other
+08/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+07/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8900,6900,7900,Maharashtra,Other
+10/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+13/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8500,6500,7500,Maharashtra,Other
+14/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+21/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8350,Maharashtra,Other
+28/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,6800,7800,Maharashtra,Other
+07/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,3000,2500,2750,Maharashtra,Other
+09/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,3000,2500,2800,Maharashtra,Other
+29/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+30/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4000,3500,3750,Maharashtra,Other
+20/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+17/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+22/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+01/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+12/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+30/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+15/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3000,2500,2700,Maharashtra,Other
+21/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14000,12000,13000,Maharashtra,White
+03/07/2026,Rice,3,Palghar,Local,Kalyan APMC,3000,2400,2900,Maharashtra,Other
+09/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+27/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+30/07/2026,Rice,3,Palghar,Local,Kalyan APMC,3500,3300,3400,Maharashtra,Other
+08/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+21/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+22/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+02/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+10/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13500,14000,Maharashtra,Other
+15/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13000,14000,Maharashtra,Other
+17/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13000,14000,Maharashtra,Other
+07/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7400,6400,6900,Maharashtra,Other
+13/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7500,6500,7000,Maharashtra,Other
+22/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7800,6600,7400,Maharashtra,Other
+28/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7600,6600,7100,Maharashtra,Other
+01/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7400,6400,6900,Maharashtra,Other
+02/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7400,6400,7000,Maharashtra,Other
+08/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7500,6500,7000,Maharashtra,Other
+06/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+12/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+01/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,1st Sort
+02/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2200,2100,2150,Maharashtra,1st Sort
+08/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2800,1600,2000,Maharashtra,1st Sort
+09/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2800,1600,2000,Maharashtra,1st Sort
+12/07/2026,Onion,23,Palghar,Local,Kalyan APMC,3000,1800,2400,Maharashtra,1st Sort
+15/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2600,2400,2500,Maharashtra,1st Sort
+14/07/2026,Onion,23,Palghar,Local,Kalyan APMC,3000,1800,2400,Maharashtra,1st Sort
+20/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2700,2400,2550,Maharashtra,1st Sort
+02/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,17000,9000,13000,Maharashtra,Other
+02/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,11000,10500,10500,Maharashtra,Mogan Medium
+10/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12000,10500,11500,Maharashtra,Mogan Medium
+21/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+21/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,2000,3000,Maharashtra,Totapuri
+21/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,14000,11000,12500,Maharashtra,Other
+23/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,15000,12000,13000,Maharashtra,Other
+30/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,15000,10000,12500,Maharashtra,Other
+12/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1200,800,1000,Maharashtra,Other
+21/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1500,1000,1250,Maharashtra,Other
+02/07/2026,Guar,75,Palghar,Local,Kalyan APMC,4000,3500,3750,Maharashtra,Other
+16/07/2026,Guar,75,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+14/07/2026,Guar,75,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+21/07/2026,Guar,75,Palghar,Local,Kalyan APMC,5500,3500,4500,Maharashtra,Other
+23/07/2026,Guar,75,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+02/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+03/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+08/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+09/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+12/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+14/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+27/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+28/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+29/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,15000,17500,Maharashtra,Other
+08/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,22000,16000,18000,Maharashtra,Other
+08/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1800,1500,1600,Maharashtra,Other
+12/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1400,1200,1300,Maharashtra,Other
+12/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,16000,18000,Maharashtra,Other
+24/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+29/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+03/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+08/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,16000,14000,15000,Maharashtra,Other
+22/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13000,14000,Maharashtra,Other
+23/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13000,14000,Maharashtra,Other
+17/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14000,12000,13000,Maharashtra,White
+27/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14500,13000,14000,Maharashtra,White
+30/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,16000,12000,14000,Maharashtra,White
+08/07/2026,Rice,3,Palghar,Local,Kalyan APMC,9000,3400,6000,Maharashtra,Other
+12/07/2026,Rice,3,Palghar,Local,Kalyan APMC,9000,3000,6000,Maharashtra,Other
+10/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+22/07/2026,Rice,3,Palghar,Local,Kalyan APMC,3500,2800,3100,Maharashtra,Other
+23/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+28/07/2026,Rice,3,Palghar,Local,Kalyan APMC,3600,3400,3500,Maharashtra,Other
+03/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+07/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+27/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,3000,2400,2400,Maharashtra,Other
+24/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,3000,2400,2500,Maharashtra,Other
+29/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+13/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+10/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1500,1800,Maharashtra,Other
+14/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+21/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1200,1800,Maharashtra,Other
+30/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,3000,2500,2750,Maharashtra,Other
+01/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+09/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+03/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3000,2800,2900,Maharashtra,Other
+07/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3000,2800,2900,Maharashtra,Other
+30/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3200,2800,3000,Maharashtra,Other
+29/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,1800,1000,1400,Maharashtra,Other
+02/07/2026,Orange,18,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+15/07/2026,Orange,18,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+21/07/2026,Orange,18,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+27/07/2026,Orange,18,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+29/07/2026,Orange,18,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+28/07/2026,Orange,18,Palghar,Local,Kalyan APMC,7000,4000,5500,Maharashtra,Other
+02/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,13000,10000,11500,Maharashtra,Other
+08/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,7000,5000,6000,Maharashtra,Other
+12/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,7000,5000,6000,Maharashtra,Other
+24/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,8000,5000,6500,Maharashtra,Other
+29/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,6000,5500,5750,Maharashtra,Other
+14/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+21/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+27/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+28/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+01/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+07/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+08/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+15/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2200,1800,2000,Maharashtra,Other
+16/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2200,1800,2000,Maharashtra,Other
+21/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2000,1200,1600,Maharashtra,Other
+23/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2000,1200,1600,Maharashtra,Other
+28/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,1800,1200,1500,Maharashtra,Other
+30/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,1800,1000,1400,Maharashtra,Other
+02/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,4000,3200,3600,Maharashtra,Other
+03/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,4000,3500,3800,Maharashtra,Other
+08/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+22/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3500,2000,3000,Maharashtra,Other
+23/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+03/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7400,6400,6900,Maharashtra,Other
+14/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7500,6500,7000,Maharashtra,Other
+20/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7800,6600,7600,Maharashtra,Other
+17/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7800,6600,7600,Maharashtra,Other
+29/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7600,6600,7100,Maharashtra,Other
+01/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,11000,10500,10750,Maharashtra,Mogan Medium
+09/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12000,11000,11500,Maharashtra,Mogan Medium
+15/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+16/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+20/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+23/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+29/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12500,11500,12000,Maharashtra,Mogan Medium
+28/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12500,11500,12000,Maharashtra,Mogan Medium
+01/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+09/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3300,Maharashtra,Sharbati
+12/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+16/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,2800,3150,Maharashtra,Sharbati
+21/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,2800,3100,Maharashtra,Sharbati
+31/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3600,3000,3300,Maharashtra,Sharbati
+27/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,2800,3100,Maharashtra,Sharbati
+30/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3600,3000,3300,Maharashtra,Sharbati
+07/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+16/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,12000,10000,11000,Maharashtra,Other
+20/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,15000,12000,13500,Maharashtra,Other
+02/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,5000,4500,4750,Maharashtra,Other
+03/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,3000,2500,2700,Maharashtra,Other
+08/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,3000,2500,2800,Maharashtra,Other
+12/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,3000,2500,2750,Maharashtra,Other
+15/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+23/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+24/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+28/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+08/07/2026,Guava,185,Palghar,Local,Kalyan APMC,6000,3000,3500,Maharashtra,Other
+16/07/2026,Guava,185,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+02/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,2500,2000,2300,Maharashtra,Other
+01/07/2026,Guar,75,Palghar,Local,Kalyan APMC,5000,3500,4000,Maharashtra,Other
+07/07/2026,Guar,75,Palghar,Local,Kalyan APMC,5000,3500,4250,Maharashtra,Other
+08/07/2026,Guar,75,Palghar,Local,Kalyan APMC,3500,3200,3300,Maharashtra,Other
+20/07/2026,Guar,75,Palghar,Local,Kalyan APMC,5500,4000,4750,Maharashtra,Other
+27/07/2026,Guar,75,Palghar,Local,Kalyan APMC,8000,7000,7500,Maharashtra,Other
+01/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+06/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+07/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+10/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+30/07/2026,Guar,75,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+15/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+20/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+22/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+24/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+08/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,4200,3800,4000,Maharashtra,Other
+15/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+16/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+20/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,3500,3000,3250,Maharashtra,Other
+02/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,3600,3200,3400,Maharashtra,Other
+08/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+09/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+10/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+14/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+22/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+06/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+23/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+30/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+27/07/2026,Beans,94,Palghar,Local,Kalyan APMC,5500,4000,4500,Maharashtra,Other
+28/07/2026,Beans,94,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+12/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+15/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8350,Maharashtra,Other
+20/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8350,Maharashtra,Other
+24/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8350,Maharashtra,Other
+13/07/2026,Gur(Jaggery),74,Palghar,FAQ,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+13/07/2026,Onion,23,Palghar,Local,Kalyan APMC,3000,1800,2400,Maharashtra,1st Sort
+16/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2600,2400,2500,Maharashtra,1st Sort
+21/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2300,2200,2250,Maharashtra,1st Sort
+29/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2800,2000,2400,Maharashtra,1st Sort
+27/07/2026,Onion,23,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,1st Sort
+30/07/2026,Onion,23,Palghar,Local,Kalyan APMC,1800,1200,1500,Maharashtra,2nd Sort
+15/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Totapuri
+07/07/2026,Apple,17,Palghar,Local,Kalyan APMC,22000,15000,18500,Maharashtra,Simla
+15/07/2026,Apple,17,Palghar,Local,Kalyan APMC,22000,12000,17000,Maharashtra,Simla
+21/07/2026,Apple,17,Palghar,Local,Kalyan APMC,24000,20000,22000,Maharashtra,Simla
+29/07/2026,Apple,17,Palghar,Local,Kalyan APMC,23000,14000,18500,Maharashtra,Simla
+30/07/2026,Apple,17,Palghar,Local,Kalyan APMC,22000,15000,18500,Maharashtra,Simla
+08/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4000,3200,3500,Maharashtra,Other
+27/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,6000,3600,5000,Maharashtra,Other
+30/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4500,2500,3500,Maharashtra,Other
+16/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+16/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+23/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+10/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+07/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+08/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+10/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,4500,4000,4300,Maharashtra,Other
+23/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+24/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+01/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+07/07/2026,Mousambi(Sweet Lime),77,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+15/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+21/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,2000,1200,1600,Maharashtra,Other
+01/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,12000,10000,11000,Maharashtra,Other
+02/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,13000,12000,12500,Maharashtra,Other
+08/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,18000,15000,17000,Maharashtra,Other
+09/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,18000,15000,17000,Maharashtra,Other
+12/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,18000,15000,16500,Maharashtra,Other
+16/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,14000,12000,13500,Maharashtra,Other
+20/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,14000,10000,12000,Maharashtra,Other
+22/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,15000,11000,13000,Maharashtra,Other
+01/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1500,1000,1250,Maharashtra,Other
+03/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1500,1000,1250,Maharashtra,Other
+10/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1200,900,1100,Maharashtra,Other
+09/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,22000,16000,18000,Maharashtra,Other
+20/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,15000,17500,Maharashtra,Other
+22/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,15000,17500,Maharashtra,Other
+24/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,16000,18000,Maharashtra,Other
+28/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,16000,18000,Maharashtra,Other
+01/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1300,1200,1250,Maharashtra,Other
+07/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+09/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+22/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,4000,4500,Maharashtra,Other
+08/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,3000,2500,2800,Maharashtra,Other
+27/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+24/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2000,1600,1800,Maharashtra,Other
+28/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+03/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2200,2000,2100,Maharashtra,Other
+22/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+23/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2200,2600,Maharashtra,Other
+09/07/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,4000,3200,3500,Maharashtra,Other
+20/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14000,12000,13000,Maharashtra,White
+23/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14000,12000,13000,Maharashtra,White
+24/07/2026,"Sesamum(Sesame,Gingelly,Til)",11,Palghar,FAQ,Kalyan APMC,14000,12000,13000,Maharashtra,White
+01/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+07/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+12/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+16/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13000,14000,Maharashtra,Other
+20/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,15000,13000,14000,Maharashtra,Other
+27/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14000,12000,13000,Maharashtra,Other
+28/07/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14500,12500,13500,Maharashtra,Other
+22/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+29/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,14000,10000,12000,Maharashtra,Other
+01/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+02/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,9000,10000,Maharashtra,Other
+10/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+14/07/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,12000,8000,10000,Maharashtra,Other
+07/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+01/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,1000,800,900,Maharashtra,Other
+02/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,2500,2200,2350,Maharashtra,Other
+20/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+08/07/2026,Tomato,78,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+29/07/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,3500,3000,3250,Maharashtra,Other
+16/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+06/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1300,1200,1250,Maharashtra,Other
+07/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1300,1200,1250,Maharashtra,Other
+06/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,16000,18000,Maharashtra,Other
+03/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,1st Sort
+06/07/2026,Onion,23,Palghar,Local,Kalyan APMC,2500,1600,2000,Maharashtra,1st Sort
+01/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Totapuri
+02/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Totapuri
+07/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Totapuri
+08/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,2500,3600,Maharashtra,Totapuri
+09/07/2026,Mango,20,Palghar,Local,Kalyan APMC,4000,2500,3600,Maharashtra,Totapuri
+27/07/2026,Mango,20,Palghar,Local,Kalyan APMC,2400,2000,2200,Maharashtra,Totapuri
+14/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,20000,16000,18000,Maharashtra,Other
+10/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+16/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3000,2500,2700,Maharashtra,Other
+24/07/2026,Brinjal,35,Palghar,Local,Kalyan APMC,3000,2200,2500,Maharashtra,Other
+15/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,7000,6500,6800,Maharashtra,Other
+21/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+22/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+27/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+30/07/2026,Drumstick,168,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+07/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+08/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,2000,1500,1800,Maharashtra,Other
+03/07/2026,Guar,75,Palghar,Local,Kalyan APMC,5000,3500,4000,Maharashtra,Other
+10/07/2026,Guar,75,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+24/07/2026,Guar,75,Palghar,Local,Kalyan APMC,7000,6000,6500,Maharashtra,Other
+16/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+30/07/2026,Gur(Jaggery),74,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+28/07/2026,Papaya,72,Palghar,Local,Kalyan APMC,4000,2000,3000,Maharashtra,Other
+29/07/2026,Seetapal,201,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+01/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+02/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+03/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+13/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+15/07/2026,Green Peas,50,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+27/07/2026,Onion,23,Palghar,Local,Kalyan APMC,1700,1500,1600,Maharashtra,2nd Sort
+07/07/2026,Garlic,25,Palghar,Local,Kalyan APMC,23000,17000,20000,Maharashtra,Other
+16/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7600,6600,7500,Maharashtra,Other
+23/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7800,6800,7600,Maharashtra,Other
+27/07/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,7800,6600,7600,Maharashtra,Other
+03/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,11000,10500,10750,Maharashtra,Mogan Medium
+06/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,11000,10500,10700,Maharashtra,Mogan Medium
+07/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,11000,10500,10750,Maharashtra,Mogan Medium
+24/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,13000,12000,12500,Maharashtra,Mogan Medium
+30/07/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,12500,11500,12000,Maharashtra,Mogan Medium
+12/07/2026,Beans,94,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+15/07/2026,Beans,94,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+16/07/2026,Beans,94,Palghar,Local,Kalyan APMC,6000,5500,5700,Maharashtra,Other
+06/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+13/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3500,3000,3250,Maharashtra,Sharbati
+29/07/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3600,3000,3300,Maharashtra,Sharbati
+01/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+09/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+22/07/2026,Cucumbar(Kheera),159,Palghar,Local,Kalyan APMC,2000,1200,1600,Maharashtra,Other
+14/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+16/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3000,1500,2450,Maharashtra,Other
+21/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3000,1600,2200,Maharashtra,Other
+22/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3000,1600,2200,Maharashtra,Other
+23/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+28/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3500,2000,2750,Maharashtra,Other
+29/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,2500,1500,2000,Maharashtra,Other
+27/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1500,900,1200,Maharashtra,Other
+29/07/2026,Potato,24,Palghar,Local,Kalyan APMC,1500,1000,1250,Maharashtra,Other
+01/07/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,3500,2500,3250,Maharashtra,Other
+10/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,14000,12000,13000,Maharashtra,Other
+15/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,14000,13000,13500,Maharashtra,Other
+14/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,18000,15000,16000,Maharashtra,Other
+27/07/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,18000,11000,13500,Maharashtra,Other
+08/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+24/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,2500,1800,2000,Maharashtra,Other
+30/07/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,2000,1000,1500,Maharashtra,Other
+01/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+06/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+07/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+13/07/2026,Rice,3,Palghar,Local,Kalyan APMC,9000,3000,6000,Maharashtra,Other
+21/07/2026,Rice,3,Palghar,Local,Kalyan APMC,8500,3500,6000,Maharashtra,Other
+01/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+07/07/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+01/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+15/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3000,2500,2700,Maharashtra,Other
+27/07/2026,Carrot,153,Palghar,Local,Kalyan APMC,3500,2500,3000,Maharashtra,Other
+15/07/2026,Guava,185,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+01/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2200,2000,2100,Maharashtra,Other
+02/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,1600,1500,1550,Maharashtra,Other
+08/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+15/07/2026,Lime,180,Palghar,Local,Kalyan APMC,5000,4500,4800,Maharashtra,Other
+20/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+27/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,4000,4500,Maharashtra,Other
+28/07/2026,Lime,180,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+30/07/2026,Cabbage,154,Palghar,Local,Kalyan APMC,2500,1800,2150,Maharashtra,Other
+06/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+15/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,12000,10000,11000,Maharashtra,Other
+22/07/2026,Ginger(Green),103,Palghar,Local,Kalyan APMC,14000,11000,12500,Maharashtra,Other
+15/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+30/07/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+01/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,6000,4000,5000,Maharashtra,Other
+07/07/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+03/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,7000,4000,5800,Maharashtra,Other
+15/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,6000,5500,5800,Maharashtra,Other
+16/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,6000,5500,5800,Maharashtra,Other
+20/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,8000,5000,6500,Maharashtra,Other
+21/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,8000,5000,6500,Maharashtra,Other
+23/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,8000,5000,6500,Maharashtra,Other
+30/07/2026,French Beans(Frasbean),298,Palghar,Local,Kalyan APMC,6000,5000,5500,Maharashtra,Other
+22/07/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+09/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,9000,7000,8000,Maharashtra,Other
+22/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8350,Maharashtra,Other
+23/07/2026,Mataki,93,Palghar,Local,Kalyan APMC,8800,7800,8400,Maharashtra,Other
+01/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+03/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+07/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4500,3500,4000,Maharashtra,Other
+10/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+15/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,5500,4500,5000,Maharashtra,Other
+16/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,5500,4500,5000,Maharashtra,Other
+20/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4500,4000,4250,Maharashtra,Other
+22/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,5500,3500,4500,Maharashtra,Other
+23/07/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,6000,3000,5000,Maharashtra,Other
+02/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3000,2800,2900,Maharashtra,Other
+09/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3000,2800,2900,Maharashtra,Other
+12/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3600,3000,3300,Maharashtra,Other
+09/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+13/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+15/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+29/07/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+01/07/2026,Apple,17,Palghar,Local,Kalyan APMC,22000,12000,17000,Maharashtra,Simla
+08/07/2026,Apple,17,Palghar,Local,Kalyan APMC,20000,15000,18000,Maharashtra,Simla
+10/07/2026,Apple,17,Palghar,Local,Kalyan APMC,22000,15000,18000,Maharashtra,Simla
+16/07/2026,Apple,17,Palghar,Local,Kalyan APMC,22000,12000,17000,Maharashtra,Simla
+16/07/2026,Orange,18,Palghar,Local,Kalyan APMC,5000,3000,4000,Maharashtra,Other
+01/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,3000,2500,2700,Maharashtra,Other
+10/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+16/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+20/07/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,4200,3500,3850,Maharashtra,Other
+17/07/2026,Bitter gourd,81,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+17/07/2026,Brinjal,35,Palghar,Local,Murbad APMC,2500,1500,2000,Maharashtra,Other
+21/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,2500,1500,2000,Maharashtra,Other
+02/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+03/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,3000,2000,2500,Maharashtra,Other
+06/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+13/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,3500,2500,3000,Maharashtra,Other
+03/07/2026,Bitter gourd,81,Palghar,Local,Murbad APMC,4500,3500,4000,Maharashtra,Other
+04/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+09/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+03/07/2026,Brinjal,35,Palghar,Local,Murbad APMC,2500,1500,2000,Maharashtra,Other
+10/07/2026,Beans,94,Palghar,Local,Murbad APMC,7500,6500,7000,Maharashtra,Other
+20/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+24/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+10/07/2026,Bitter gourd,81,Palghar,Local,Murbad APMC,5000,4000,4500,Maharashtra,Other
+08/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+07/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4500,3500,4000,Maharashtra,Other
+15/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4500,3500,4000,Maharashtra,Other
+27/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+10/07/2026,Chilly Capsicum,88,Palghar,Local,Murbad APMC,5000,4000,4500,Maharashtra,Other
+07/07/2026,Brinjal,35,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+10/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,5000,4000,4500,Maharashtra,Other
+14/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+16/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+22/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+23/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,3000,2000,2500,Maharashtra,Other
+28/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4500,3500,4000,Maharashtra,Other
+30/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4500,3500,4000,Maharashtra,Other
+03/07/2026,Beans,94,Palghar,Local,Murbad APMC,6500,5500,6000,Maharashtra,Other
+13/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4500,3500,4000,Maharashtra,Other
+10/07/2026,Brinjal,35,Palghar,Local,Murbad APMC,4500,3500,4000,Maharashtra,Other
+01/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,3500,3000,3200,Maharashtra,Other
+03/07/2026,Chilly Capsicum,88,Palghar,Local,Murbad APMC,5500,4500,5000,Maharashtra,Other
+31/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+17/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+29/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+01/07/2026,Rice,3,Palghar,Local,Palghar APMC,4305,4305,4305,Maharashtra,1009 Kar
+07/07/2026,Rice,3,Palghar,Local,Palghar APMC,4350,4350,4350,Maharashtra,1009 Kar
+09/07/2026,Rice,3,Palghar,Local,Palghar APMC,4450,4450,4450,Maharashtra,1009 Kar
+24/07/2026,Rice,3,Palghar,Local,Palghar APMC,5650,5650,5650,Maharashtra,1009 Kar
+01/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3320,3320,3320,Maharashtra,Other
+20/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3220,3220,3220,Maharashtra,Other
+30/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3300,3300,3300,Maharashtra,Other
+08/07/2026,Rice,3,Palghar,Local,Palghar APMC,4400,4400,4400,Maharashtra,1009 Kar
+10/07/2026,Rice,3,Palghar,Local,Palghar APMC,4575,4575,4575,Maharashtra,1009 Kar
+19/07/2026,Rice,3,Palghar,Local,Palghar APMC,4831,4831,4831,Maharashtra,1009 Kar
+26/07/2026,Rice,3,Palghar,Local,Palghar APMC,5500,5500,5500,Maharashtra,1009 Kar
+27/07/2026,Rice,3,Palghar,Local,Palghar APMC,5101,5101,5101,Maharashtra,1009 Kar
+28/07/2026,Rice,3,Palghar,Local,Palghar APMC,4950,4950,4950,Maharashtra,1009 Kar
+13/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3300,3300,3300,Maharashtra,Other
+16/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3201,3201,3201,Maharashtra,Other
+18/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3350,3350,3350,Maharashtra,Other
+24/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3300,3300,3300,Maharashtra,Other
+02/07/2026,Rice,3,Palghar,Local,Palghar APMC,4500,4500,4500,Maharashtra,1009 Kar
+04/07/2026,Rice,3,Palghar,Local,Palghar APMC,4540,4540,4540,Maharashtra,1009 Kar
+16/07/2026,Rice,3,Palghar,Local,Palghar APMC,5151,5151,5151,Maharashtra,1009 Kar
+17/07/2026,Rice,3,Palghar,Local,Palghar APMC,5250,5250,5250,Maharashtra,1009 Kar
+20/07/2026,Rice,3,Palghar,Local,Palghar APMC,5001,5001,5001,Maharashtra,1009 Kar
+21/07/2026,Rice,3,Palghar,Local,Palghar APMC,5245,5245,5245,Maharashtra,1009 Kar
+29/07/2026,Rice,3,Palghar,Local,Palghar APMC,4700,4700,4700,Maharashtra,1009 Kar
+03/07/2026,Rice,3,Palghar,Local,Palghar APMC,4551,4551,4551,Maharashtra,1009 Kar
+14/07/2026,Rice,3,Palghar,Local,Palghar APMC,4850,4850,4850,Maharashtra,1009 Kar
+15/07/2026,Rice,3,Palghar,Local,Palghar APMC,5275,5275,5275,Maharashtra,1009 Kar
+30/07/2026,Rice,3,Palghar,Local,Palghar APMC,5270,5270,5270,Maharashtra,1009 Kar
+03/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3260,3260,3260,Maharashtra,Other
+10/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3320,3320,3320,Maharashtra,Other
+09/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3300,3300,3300,Maharashtra,Other
+27/07/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3320,3320,3320,Maharashtra,Other
+05/07/2026,Rice,3,Palghar,Local,Palghar APMC,4350,4350,4350,Maharashtra,1009 Kar
+06/07/2026,Rice,3,Palghar,Local,Palghar APMC,4275,4275,4275,Maharashtra,1009 Kar
+12/07/2026,Rice,3,Palghar,Local,Palghar APMC,4600,4600,4600,Maharashtra,1009 Kar
+13/07/2026,Rice,3,Palghar,Local,Palghar APMC,4605,4605,4605,Maharashtra,1009 Kar
+18/07/2026,Rice,3,Palghar,Local,Palghar APMC,4825,4825,4825,Maharashtra,1009 Kar
+22/07/2026,Rice,3,Palghar,Local,Palghar APMC,5410,5410,5410,Maharashtra,1009 Kar
+23/07/2026,Rice,3,Palghar,Local,Palghar APMC,5320,5320,5320,Maharashtra,1009 Kar
+31/07/2026,Rice,3,Palghar,Local,Palghar APMC,5320,5320,5320,Maharashtra,1009 Kar
+02/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Shahapur APMC,2500,2000,2300,Maharashtra,Other
+01/07/2026,Bhindi(Ladies Finger),85,Palghar,Local,Shahapur APMC,2500,2000,2300,Maharashtra,Other
+23/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5000,4000,4500,Maharashtra,Other
+30/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,6000,4000,5000,Maharashtra,Other
+03/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3400,3000,3200,Maharashtra,Other
+22/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,4500,3500,4000,Maharashtra,Other
+03/07/2026,Jowar(Sorghum),5,Palghar,FAQ,Ulhasnagar APMC,4200,3800,4000,Maharashtra,Other
+02/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,6000,4000,5000,Maharashtra,Other
+31/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5000,4000,4500,Maharashtra,Other
+26/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5500,3500,4500,Maharashtra,Other
+29/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3500,3000,3250,Maharashtra,Other
+23/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3500,3000,3250,Maharashtra,Other
+24/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3600,3000,3300,Maharashtra,Other
+27/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3500,3000,3250,Maharashtra,Other
+02/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3400,3000,3200,Maharashtra,Other
+01/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5500,4500,5000,Maharashtra,Other
+27/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,6000,4000,5000,Maharashtra,Other
+29/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5000,4000,4500,Maharashtra,Other
+03/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5000,4000,4500,Maharashtra,Other
+28/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5000,4000,4500,Maharashtra,Other
+28/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3400,3000,3200,Maharashtra,Other
+30/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3600,3200,3400,Maharashtra,Other
+31/07/2026,Jowar(Sorghum),5,Palghar,Local,Ulhasnagar APMC,4200,3800,4000,Maharashtra,Other
+01/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3500,3000,3250,Maharashtra,Other
+31/07/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3500,3000,3250,Maharashtra,Other
+22/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,6500,4500,5500,Maharashtra,Other
+24/07/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5000,4000,4500,Maharashtra,Other
+02/07/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Ulhasnagar APMC,3200,2800,3000,Maharashtra,Other
+14/07/2026,Rice,3,Palghar,Local,Vasai APMC,3960,3250,3350,Maharashtra,1009 Kar
+30/07/2026,Rice,3,Palghar,Local,Vasai APMC,4920,3250,3790,Maharashtra,1009 Kar
+16/07/2026,Rice,3,Palghar,Local,Vasai APMC,4960,3250,3790,Maharashtra,1009 Kar
+28/07/2026,Rice,3,Palghar,Local,Vasai APMC,4960,3390,4150,Maharashtra,1009 Kar
+27/07/2026,Rice,3,Palghar,Local,Vasai APMC,4250,3800,4150,Maharashtra,1009 Kar
+01/07/2026,Rice,3,Palghar,Local,Vasai APMC,3960,2795,3540,Maharashtra,1009 Kar
+17/07/2026,Rice,3,Palghar,Local,Vasai APMC,4250,3250,3950,Maharashtra,1009 Kar
+22/07/2026,Rice,3,Palghar,Local,Vasai APMC,4960,3750,4450,Maharashtra,1009 Kar
+31/07/2026,Rice,3,Palghar,Local,Vasai APMC,4750,3390,4260,Maharashtra,1009 Kar
+20/07/2026,Rice,3,Palghar,Local,Vasai APMC,4750,3250,4150,Maharashtra,1009 Kar
+21/07/2026,Rice,3,Palghar,Local,Vasai APMC,4250,3390,3890,Maharashtra,1009 Kar
+18/07/2026,Rice,3,Palghar,Local,Vasai APMC,5350,3560,4450,Maharashtra,1009 Kar
+02/07/2026,Rice,3,Palghar,Local,Vasai APMC,4850,3150,3350,Maharashtra,1009 Kar
+03/07/2026,Rice,3,Palghar,Local,Vasai APMC,4750,3390,3950,Maharashtra,1009 Kar
+10/07/2026,Rice,3,Palghar,Local,Vasai APMC,4920,3250,3790,Maharashtra,1009 Kar
+09/07/2026,Rice,3,Palghar,Local,Vasai APMC,4760,3505,4250,Maharashtra,1009 Kar
+13/07/2026,Rice,3,Palghar,Local,Vasai APMC,4850,2980,3425,Maharashtra,1009 Kar
+15/07/2026,Rice,3,Palghar,Local,Vasai APMC,3890,2795,3350,Maharashtra,1009 Kar
+24/07/2026,Rice,3,Palghar,Local,Vasai APMC,4850,3150,3540,Maharashtra,1009 Kar

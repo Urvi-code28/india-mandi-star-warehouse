@@ -1,0 +1,59 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+04/11/2026,Rice,3,Palghar,Local,APMC  VASAI,3960,2795,3350,Maharashtra,1009 Kar
+30/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4750,2790,3590,Maharashtra,1009 Kar
+02/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,2980,3860,Maharashtra,1009 Kar
+09/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,2980,3790,Maharashtra,1009 Kar
+07/11/2026,Rice,3,Palghar,Local,APMC  VASAI,5280,3450,4250,Maharashtra,1009 Kar
+16/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,2790,4250,Maharashtra,1009 Kar
+15/11/2026,Rice,3,Palghar,Local,APMC  VASAI,3965,2560,3490,Maharashtra,1009 Kar
+18/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4690,3350,4150,Maharashtra,1009 Kar
+17/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4690,3450,4250,Maharashtra,1009 Kar
+25/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4650,3560,4250,Maharashtra,1009 Kar
+05/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,2560,3590,Maharashtra,1009 Kar
+12/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4760,3505,4540,Maharashtra,1009 Kar
+26/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4650,2560,4250,Maharashtra,1009 Kar
+06/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4760,3505,4250,Maharashtra,1009 Kar
+14/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4690,3450,4150,Maharashtra,1009 Kar
+19/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4760,3505,4250,Maharashtra,1009 Kar
+21/11/2026,Rice,3,Palghar,Local,APMC  VASAI,3860,2795,3350,Maharashtra,1009 Kar
+23/11/2026,Rice,3,Palghar,Local,APMC  VASAI,3960,2980,3350,Maharashtra,1009 Kar
+20/11/2026,Rice,3,Palghar,Local,APMC  VASAI,3965,2560,3490,Maharashtra,1009 Kar
+24/11/2026,Rice,3,Palghar,Local,APMC  VASAI,3965,2790,3490,Maharashtra,1009 Kar
+27/11/2026,Rice,3,Palghar,Local,APMC  VASAI,3965,2790,3490,Maharashtra,1009 Kar
+29/11/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,2790,4250,Maharashtra,1009 Kar
+20/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,4400,4400,4400,Maharashtra,Other
+30/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,4100,4100,4100,Maharashtra,Other
+05/11/2026,Rice,3,Palghar,Local,APMC Palghar ,5700,5700,5700,Maharashtra,1009 Kar
+07/11/2026,Rice,3,Palghar,Local,APMC Palghar ,6201,6201,6201,Maharashtra,1009 Kar
+16/11/2026,Rice,3,Palghar,Local,APMC Palghar ,7200,7200,7200,Maharashtra,1009 Kar
+19/11/2026,Rice,3,Palghar,Local,APMC Palghar ,7550,7550,7550,Maharashtra,1009 Kar
+29/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8100,8100,8100,Maharashtra,1009 Kar
+17/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,4500,4500,4500,Maharashtra,Other
+25/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,4200,4200,4200,Maharashtra,Other
+04/11/2026,Rice,3,Palghar,Local,APMC Palghar ,5500,5500,5500,Maharashtra,1009 Kar
+13/11/2026,Rice,3,Palghar,Local,APMC Palghar ,6600,6600,6600,Maharashtra,1009 Kar
+15/11/2026,Rice,3,Palghar,Local,APMC Palghar ,6900,6900,6900,Maharashtra,1009 Kar
+23/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8500,8500,8500,Maharashtra,1009 Kar
+27/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8500,8500,8500,Maharashtra,1009 Kar
+06/11/2026,Rice,3,Palghar,Local,APMC Palghar ,5900,5900,5900,Maharashtra,1009 Kar
+20/11/2026,Rice,3,Palghar,Local,APMC Palghar ,7900,7900,7900,Maharashtra,1009 Kar
+24/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8400,8400,8400,Maharashtra,1009 Kar
+02/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3300,3300,3300,Maharashtra,Other
+07/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3600,3600,3600,Maharashtra,Other
+12/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3900,3900,3900,Maharashtra,Other
+13/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,4200,4200,4200,Maharashtra,Other
+27/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,4500,4500,4500,Maharashtra,Other
+02/11/2026,Rice,3,Palghar,Local,APMC Palghar ,5170,5170,5170,Maharashtra,1009 Kar
+01/11/2026,Rice,3,Palghar,Local,APMC Palghar ,5250,5250,5250,Maharashtra,1009 Kar
+03/11/2026,Rice,3,Palghar,Local,APMC Palghar ,5510,5510,5510,Maharashtra,1009 Kar
+11/11/2026,Rice,3,Palghar,Local,APMC Palghar ,6010,6010,6010,Maharashtra,1009 Kar
+17/11/2026,Rice,3,Palghar,Local,APMC Palghar ,6900,6900,6900,Maharashtra,1009 Kar
+18/11/2026,Rice,3,Palghar,Local,APMC Palghar ,7050,7050,7050,Maharashtra,1009 Kar
+25/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8600,8600,8600,Maharashtra,1009 Kar
+30/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8400,8400,8400,Maharashtra,1009 Kar
+12/11/2026,Rice,3,Palghar,Local,APMC Palghar ,6400,6400,6400,Maharashtra,1009 Kar
+21/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8200,8200,8200,Maharashtra,1009 Kar
+22/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8400,8400,8400,Maharashtra,1009 Kar
+26/11/2026,Rice,3,Palghar,Local,APMC Palghar ,8900,8900,8900,Maharashtra,1009 Kar
+23/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,4150,4150,4150,Maharashtra,Other
+16/11/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,4100,4100,4100,Maharashtra,Other

@@ -1,0 +1,105 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+02/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,3250,4260,Maharashtra,1009 Kar
+11/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4970,3505,4490,Maharashtra,1009 Kar
+16/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4760,3450,4540,Maharashtra,1009 Kar
+19/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,3560,4250,Maharashtra,1009 Kar
+24/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4750,2790,3590,Maharashtra,1009 Kar
+04/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4690,3505,4250,Maharashtra,1009 Kar
+17/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,3250,3790,Maharashtra,1009 Kar
+30/09/2026,Rice,3,Palghar,Local,APMC  VASAI,3890,2795,3425,Maharashtra,1009 Kar
+05/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,2980,3425,Maharashtra,1009 Kar
+18/09/2026,Rice,3,Palghar,Local,APMC  VASAI,5280,3860,4540,Maharashtra,1009 Kar
+23/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4650,2560,3490,Maharashtra,1009 Kar
+08/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4690,3505,4250,Maharashtra,1009 Kar
+10/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4760,3450,4250,Maharashtra,1009 Kar
+21/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4800,3350,4150,Maharashtra,1009 Kar
+22/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,2860,3540,Maharashtra,1009 Kar
+28/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4650,2790,3490,Maharashtra,1009 Kar
+29/09/2026,Rice,3,Palghar,Local,APMC  VASAI,3965,2655,3560,Maharashtra,1009 Kar
+01/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4850,3750,4450,Maharashtra,1009 Kar
+07/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4690,3450,4250,Maharashtra,1009 Kar
+26/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4760,3450,4540,Maharashtra,1009 Kar
+09/09/2026,Rice,3,Palghar,Local,APMC  VASAI,3890,2795,3540,Maharashtra,1009 Kar
+15/09/2026,Rice,3,Palghar,Local,APMC  VASAI,4650,2560,3490,Maharashtra,1009 Kar
+04/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4700,4700,4700,Maharashtra,1009 Kar
+08/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4900,4900,4900,Maharashtra,1009 Kar
+07/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4950,4950,4950,Maharashtra,1009 Kar
+11/09/2026,Rice,3,Palghar,Local,APMC Palghar ,5151,5151,5151,Maharashtra,1009 Kar
+14/09/2026,Rice,3,Palghar,Local,APMC Palghar ,5501,5501,5501,Maharashtra,1009 Kar
+15/09/2026,Rice,3,Palghar,Local,APMC Palghar ,5300,5300,5300,Maharashtra,1009 Kar
+16/09/2026,Rice,3,Palghar,Local,APMC Palghar ,5400,5400,5400,Maharashtra,1009 Kar
+29/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3300,3300,3300,Maharashtra,Other
+09/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3320,3320,3320,Maharashtra,Other
+18/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3350,3350,3350,Maharashtra,Other
+24/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3170,3170,3170,Maharashtra,Other
+01/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4801,4801,4801,Maharashtra,1009 Kar
+19/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4901,4901,4901,Maharashtra,1009 Kar
+24/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4575,4575,4575,Maharashtra,1009 Kar
+27/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4600,4600,4600,Maharashtra,1009 Kar
+12/09/2026,Rice,3,Palghar,Local,APMC Palghar ,5275,5275,5275,Maharashtra,1009 Kar
+17/09/2026,Rice,3,Palghar,Local,APMC Palghar ,5500,5500,5500,Maharashtra,1009 Kar
+23/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4605,4605,4605,Maharashtra,1009 Kar
+30/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4400,4400,4400,Maharashtra,1009 Kar
+26/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4901,4901,4901,Maharashtra,1009 Kar
+28/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4900,4900,4900,Maharashtra,1009 Kar
+07/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3425,3425,3425,Maharashtra,Other
+02/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4975,4975,4975,Maharashtra,1009 Kar
+03/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4600,4600,4600,Maharashtra,1009 Kar
+06/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4600,4600,4600,Maharashtra,1009 Kar
+10/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4601,4601,4601,Maharashtra,1009 Kar
+25/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4601,4601,4601,Maharashtra,1009 Kar
+01/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3300,3300,3300,Maharashtra,Other
+09/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4825,4825,4825,Maharashtra,1009 Kar
+21/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4801,4801,4801,Maharashtra,1009 Kar
+29/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4850,4850,4850,Maharashtra,1009 Kar
+21/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3320,3320,3320,Maharashtra,Other
+16/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3400,3400,3400,Maharashtra,Other
+05/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3400,3400,3400,Maharashtra,Other
+10/09/2026,Wheat,1,Palghar,FAQ,APMC Palghar ,3300,3300,3300,Maharashtra,Other
+05/09/2026,Rice,3,Palghar,Local,APMC Palghar ,5151,5151,5151,Maharashtra,1009 Kar
+20/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4851,4851,4851,Maharashtra,1009 Kar
+18/09/2026,Rice,3,Palghar,Local,APMC Palghar ,5075,5075,5075,Maharashtra,1009 Kar
+22/09/2026,Rice,3,Palghar,Local,APMC Palghar ,4725,4725,4725,Maharashtra,1009 Kar
+01/09/2026,Rice,3,Palghar,Local,APMC VASAI,4850,3750,4450,Maharashtra,1009 Kar
+02/09/2026,Rice,3,Palghar,Local,APMC VASAI,4850,3250,4260,Maharashtra,1009 Kar
+01/09/2026,Cow,212,Palghar,Local,Kalyan APMC,70000,50000,60000,Maharashtra,Other
+01/09/2026,Bajra(Pearl Millet/Cumbu),28,Palghar,FAQ,Kalyan APMC,3400,3200,3300,Maharashtra,Other
+01/09/2026,Green Peas,50,Palghar,Local,Kalyan APMC,12400,11200,11800,Maharashtra,Other
+01/09/2026,Brinjal,35,Palghar,Local,Kalyan APMC,2000,1600,1800,Maharashtra,Other
+01/09/2026,Beans,94,Palghar,Local,Kalyan APMC,5000,4000,4500,Maharashtra,Other
+01/09/2026,Black Gram(Urd Beans)(Whole),8,Palghar,FAQ,Kalyan APMC,14400,13600,14000,Maharashtra,Mogan Medium
+01/09/2026,Elephant Yam(Suran)/Amorphophallus,296,Palghar,Local,Kalyan APMC,3500,3000,3250,Maharashtra,Other
+01/09/2026,Bhindi(Ladies Finger),85,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+01/09/2026,Ground Nut Seed,268,Palghar,Local,Kalyan APMC,14800,13200,14000,Maharashtra,Other
+01/09/2026,Ridgeguard(Tori),160,Palghar,Local,Kalyan APMC,3500,3000,3250,Maharashtra,Other
+01/09/2026,Peas Wet,174,Palghar,Local,Kalyan APMC,8000,6000,7000,Maharashtra,Other
+01/09/2026,Cabbage,154,Palghar,Local,Kalyan APMC,1600,1400,1500,Maharashtra,Other
+01/09/2026,Carrot,153,Palghar,Local,Kalyan APMC,2500,2000,2250,Maharashtra,Other
+01/09/2026,Bitter gourd,81,Palghar,Local,Kalyan APMC,3000,2500,2750,Maharashtra,Other
+01/09/2026,Cauliflower,34,Palghar,Local,Kalyan APMC,2000,1600,1800,Maharashtra,Other
+01/09/2026,Chilly Capsicum,88,Palghar,Local,Kalyan APMC,3000,2000,2500,Maharashtra,Other
+01/09/2026,She Buffalo,217,Palghar,Local,Kalyan APMC,104000,85000,100000,Maharashtra,Other
+01/09/2026,Guar,75,Palghar,Local,Kalyan APMC,7000,5000,6000,Maharashtra,Other
+01/09/2026,Garlic,25,Palghar,Local,Kalyan APMC,22000,10000,16000,Maharashtra,Other
+01/09/2026,Potato,24,Palghar,Local,Kalyan APMC,1200,1000,1100,Maharashtra,Other
+01/09/2026,Rice,3,Palghar,Local,Kalyan APMC,10200,8200,9200,Maharashtra,Other
+01/09/2026,Wheat,1,Palghar,FAQ,Kalyan APMC,3400,3200,3300,Maharashtra,Sharbati
+01/09/2026,Sweet Pumpkin,173,Palghar,Local,Kalyan APMC,1000,800,900,Maharashtra,Other
+01/09/2026,Bengal Gram(Gram)(Whole),6,Palghar,FAQ,Kalyan APMC,8200,6500,7350,Maharashtra,Other
+01/09/2026,Corriander seed,108,Palghar,Local,Kalyan APMC,14000,10000,12000,Maharashtra,Other
+01/09/2026,Green Chilli,87,Palghar,Local,Kalyan APMC,2200,2000,2100,Maharashtra,Other
+01/09/2026,Green Gram(Moong)(Whole),9,Palghar,FAQ,Kalyan APMC,11200,10800,11000,Maharashtra,Green (Whole)
+01/09/2026,Onion,23,Palghar,Local,Kalyan APMC,4300,4000,4150,Maharashtra,1st Sort
+01/09/2026,Mataki,93,Palghar,Local,Kalyan APMC,9600,9200,9400,Maharashtra,Other
+01/09/2026,Little gourd(Kundru),302,Palghar,Local,Kalyan APMC,4000,3000,3500,Maharashtra,Other
+01/09/2026,Bottle gourd,82,Palghar,Local,Kalyan APMC,2000,1500,1750,Maharashtra,Other
+02/09/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4000,3000,3500,Maharashtra,Other
+01/09/2026,Bhindi(Ladies Finger),85,Palghar,Local,Murbad APMC,4500,3500,4000,Maharashtra,Other
+01/09/2026,Rice,3,Palghar,Local,Palghar APMC,4801,4801,4801,Maharashtra,1009 Kar
+01/09/2026,Wheat,1,Palghar,FAQ,Palghar APMC,3300,3300,3300,Maharashtra,Other
+02/09/2026,Rice,3,Palghar,Local,Palghar APMC,4975,4975,4975,Maharashtra,1009 Kar
+01/09/2026,Jowar(Sorghum),5,Palghar,Local,Ulhasnagar APMC,4400,4000,4200,Maharashtra,Other
+01/09/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,6000,5000,5500,Maharashtra,Other
+02/09/2026,Rice,3,Palghar,Local,Ulhasnagar APMC,5000,4000,4500,Maharashtra,Other
+02/09/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3600,3200,3400,Maharashtra,Other
+01/09/2026,Wheat,1,Palghar,FAQ,Ulhasnagar APMC,3600,3200,3400,Maharashtra,Other

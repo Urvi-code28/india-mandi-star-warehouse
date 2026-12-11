@@ -1,0 +1,7 @@
+﻿mandi_warehouse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: 'mandi_warehouse.duckdb'
+      threads: 4

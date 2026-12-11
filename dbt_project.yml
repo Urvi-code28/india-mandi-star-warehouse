@@ -1,0 +1,16 @@
+﻿name: 'mandi_warehouse'
+version: '1.0.0'
+config-version: 2
+
+profile: 'mandi_warehouse'
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+
+models:
+  mandi_warehouse:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

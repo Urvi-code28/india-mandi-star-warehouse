@@ -1,0 +1,30 @@
+﻿version: 2
+
+models:
+  - name: stg_mandi_prices
+    description: "Cleaned, type-cast, and deduplicated daily wholesale mandi prices ingested from dated raw CSV partitions."
+    columns:
+      - name: arrival_date
+        description: "Date when the agricultural commodity arrived at the mandi."
+      - name: state_name
+        description: "Indian state where the mandi is located."
+      - name: district_name
+        description: "Administrative district of the mandi."
+      - name: market_name
+        description: "Official APMC or wholesale market name."
+      - name: market_code
+        description: "Deterministic MD5 hash of market_name and state_name used as the natural business key."
+      - name: commodity_code
+        description: "Official Agmarknet numeric commodity identifier."
+      - name: commodity_name
+        description: "Standardized agricultural commodity name."
+      - name: variety_name
+        description: "Crop variety traded."
+      - name: grade_name
+        description: "Quality grade classification (e.g., Local, FAQ)."
+      - name: min_price_inr
+        description: "Minimum wholesale price in INR per quintal."
+      - name: max_price_inr
+        description: "Maximum wholesale price in INR per quintal."
+      - name: modal_price_inr
+        description: "Modal (most frequent) wholesale price in INR per quintal."

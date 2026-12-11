@@ -1,0 +1,126 @@
+﻿version: 2
+
+models:
+  - name: fct_daily_market_prices
+    description: "Fact table recording daily wholesale commodity prices across Indian APMCs. Grain: one row per market, commodity, variety, grade, and arrival date."
+    columns:
+      - name: price_fact_sk
+        description: "Primary surrogate key uniquely identifying each market-commodity-variety-grade-date observation."
+        tests:
+          - unique
+          - not_null
+      - name: market_sk
+        description: "Surrogate foreign key referencing dim_market_scd2."
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_market_scd2')
+                field: market_sk
+      - name: commodity_sk
+        description: "Surrogate foreign key referencing dim_commodity."
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_commodity')
+                field: commodity_sk
+      - name: date_sk
+        description: "Integer YYYYMMDD surrogate foreign key referencing dim_date."
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_sk
+      - name: variety_name
+        description: "Specific crop variety traded on the arrival date."
+      - name: grade_name
+        description: "Quality grade of the commodity lot (e.g., Local, FAQ)."
+      - name: min_price_inr
+        description: "Minimum wholesale price in INR per quintal."
+        tests:
+          - not_null
+      - name: max_price_inr
+        description: "Maximum wholesale price in INR per quintal."
+        tests:
+          - not_null
+      - name: modal_price_inr
+        description: "Modal (most frequent) wholesale price in INR per quintal."
+        tests:
+          - not_null
+      - name: price_spread_inr
+        description: "Intraday price volatility spread calculated as max_price_inr minus min_price_inr."
+
+  - name: dim_date
+    description: "Conformed calendar date dimension generated from arrival dates."
+    columns:
+      - name: date_sk
+        description: "Primary surrogate key in YYYYMMDD integer format."
+        tests:
+          - unique
+          - not_null
+      - name: date_day
+        description: "Calendar date."
+        tests:
+          - not_null
+      - name: year_num
+        description: "Four-digit calendar year."
+      - name: month_num
+        description: "Calendar month number (1 to 12)."
+      - name: month_name
+        description: "Full English name of the month."
+      - name: day_of_month
+        description: "Day number within the month."
+      - name: day_name
+        description: "Day of the week name."
+      - name: is_weekend
+        description: "Boolean flag indicating Saturday or Sunday."
+
+  - name: dim_commodity
+    description: "Conformed agricultural commodity dimension with standardized produce groups."
+    columns:
+      - name: commodity_sk
+        description: "Primary surrogate MD5 key for each commodity."
+        tests:
+          - unique
+          - not_null
+      - name: commodity_code
+        description: "Official Agmarknet numeric commodity identifier."
+      - name: commodity_name
+        description: "Standardized commodity name."
+        tests:
+          - not_null
+      - name: commodity_group
+        description: "High-level agricultural category."
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Cereals', 'Vegetables', 'Fruits', 'Pulses', 'Other Commodities']
+
+  - name: dim_market_scd2
+    description: "Slowly Changing Dimension (Type 2) tracking historical district and state attributes for each wholesale market."
+    columns:
+      - name: market_sk
+        description: "Version-specific surrogate key combining market_code and valid_from."
+        tests:
+          - unique
+          - not_null
+      - name: market_code
+        description: "Natural business key identifying the market across versions."
+        tests:
+          - not_null
+      - name: market_name
+        description: "Official APMC or mandi name."
+      - name: district_name
+        description: "Administrative district tracked for historical changes."
+      - name: state_name
+        description: "Indian state tracked for historical changes."
+      - name: valid_from
+        description: "Date when this version of the market record became active."
+        tests:
+          - not_null
+      - name: valid_to
+        description: "Date when this version expired (NULL if currently active)."
+      - name: is_current
+        description: "Boolean flag indicating whether this is the active market record."
