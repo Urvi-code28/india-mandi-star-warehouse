@@ -3,8 +3,8 @@
 An end-to-end dimensional data warehouse built over official Agmarknet wholesale commodity market prices sourced from **data.gov.in** (April–December 2026), engineered using **dbt Core**, **DuckDB**, and **Python**.
 
 ## 1. Analytical Question & Fact Table Grain
-* **Business Question:** *How do daily wholesale modal prices and intraday price spreads (max minus min price per quintal) vary across Indian APMCs, crop groups, and seasons from April to December 2026?*
-* **Fact Table Grain (`fct_daily_market_prices`):** One row per **market, commodity, variety, grade, and arrival date** (`market_sk` + `commodity_sk` + `variety_name` + `grade_name` + `date_sk`).
+- **Business Question:** *How do daily wholesale modal prices and intraday price spreads (max minus min price per quintal) vary across Indian APMCs, crop groups, and seasons from April to December 2026?*
+- **Fact Table Grain (`fct_daily_market_prices`):** One row per **market, commodity, variety, grade, and arrival date** (`market_sk` + `commodity_sk` + `variety_name` + `grade_name` + `date_sk`).
 
 ## 2. Star-Schema Architecture
 
@@ -51,11 +51,3 @@ erDiagram
     dim_market_scd2 ||--o{ fct_daily_market_prices : market_sk
     dim_commodity ||--o{ fct_daily_market_prices : commodity_sk
     dim_date ||--o{ fct_daily_market_prices : date_sk
-```
-## 3. How to Reproduce & Run Locally
-1. Clone this repository and enter `india-mandi-star-warehouse`.
-2. Create a Python virtual environment and install packages:
-   ```bash
-   python -m venv venv
-   .\venv\Scripts\Activate.ps1
-   pip install -r requirements.txt
