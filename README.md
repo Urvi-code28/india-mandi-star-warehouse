@@ -51,3 +51,11 @@ erDiagram
     dim_market_scd2 ||--o{ fct_daily_market_prices : market_sk
     dim_commodity ||--o{ fct_daily_market_prices : commodity_sk
     dim_date ||--o{ fct_daily_market_prices : date_sk
+```
+## 3. How to Reproduce & Run Locally
+1. Clone this repository and enter `india-mandi-star-warehouse`.
+2. Create a Python virtual environment and install packages:
+   ```bash
+   python -m venv venv
+   .\venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
